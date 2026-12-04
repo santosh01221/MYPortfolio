@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Santosh Khadka — IT Student, technology enthusiast and aspiring developer.">
+  <title>Santosh Khadka | IT Student Portfolio</title>
+  <style>
+    .profile-container {
+    text-align: center;
+    margin: 50px auto;
+}
+
+.profile-circle {
+    width: 250px;
+    height: 250px;
+    margin: auto;
+    border-radius: 50%;
+    padding: 6px;
+
+    background: linear-gradient(
+        45deg,
+        #a020f0,
+        #00ffff,
+        #a020f0
+    );
+
+    background-size: 300% 300%;
+
+    animation: glow 3s ease infinite,
+               float 4s ease-in-out infinite;
+
+    box-shadow: 0 0 25px #a020f0;
+}
+
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #111;
+}
+
+.profile-container h2 {
+    color: white;
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+.profile-container p {
+    color: #b88aff;
+    font-size: 16px;
+}
+
+/* Glowing animation */
+@keyframes glow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Floating animation */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+  </style>
+ 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="grid-overlay"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Santosh Khadka home"><span class="brand-mark">S</span><span>SANTOSH<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE TO LEARN & COLLABORATE</div>
+        <p class="hero-kicker">HELLO, WORLD! I'M</p>
+        <h1>Santosh<br><span class="gradient-text">Khadka.</span></h1>
+        <div class="role-line"><span class="role-prefix">I'M AN</span> <span id="typingText">IT STUDENT</span><span class="cursor">|</span></div>
+        <p class="hero-description">Curious about technology. Driven by creativity. Building my future, one line of code at a time.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" href="#contact">Contact me</a>
+        </div>
+        <div class="hero-meta">
+          <div><span class="meta-number">01</span><span class="meta-label">Curiosity first</span></div>
+          <div><span class="meta-number">∞</span><span class="meta-label">Always learning</span></div>
+          <div><span class="meta-number">IT</span><span class="meta-label">My direction</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="card-top"><span>PROFILE / 001</span><span class="live-indicator">● ONLINE</span></div>
+         <div class="profile-container">
+    <div class="profile-circle">
+        <img src="image/IMG_E6649.JPG" alt="My Profile">
+    </div>
+    <h2>Santosh Khadka</h2>
+    <p>IT Student | Web Developer</p>
+</div>
+       
+          </div>
+          <div class="profile-caption">
+         
+            <h3>Learning &<br>Creating<span class="gradient-text">.</span></h3>
+            <p> Life </p>
+          </div>
+        </div>
+       
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="intro-strip">
+      <div class="strip-track"><span>CREATIVE THINKING</span><i>✳</i><span>TECHNOLOGY</span><i>✳</i><span>CONTINUOUS LEARNING</span><i>✳</i><span>PROBLEM SOLVING</span><i>✳</i><span>CREATIVE THINKING</span><i>✳</i><span>TECHNOLOGY</span><i>✳</i></div>
+    </section>
+
+    <section class="section-shell section-block" id="about">
+      <div class="section-heading"><p class="section-index">01 / GET TO KNOW ME</p><h2>A little about <span class="gradient-text">me.</span></h2></div>
+      <div class="about-layout">
+        <div class="about-note">
+          <span class="quote-mark">“</span>
+          <p class="large-quote">I believe every expert was once a beginner who never stopped asking questions.</p>
+          <div class="note-line"></div><span class="mono-label">A MINDSET I TRY TO LIVE BY</span>
+        </div>
+        <div class="about-content">
+          <p class="lead">Hey there! I'm <strong>Santosh Khadka</strong>, an enthusiastic <strong>IT student</strong> with a growing passion for the digital world.</p>
+          <p>I'm currently studying BScCSIT and exploring how ideas become useful digital experiences. I enjoy learning programming, understanding how systems work, and experimenting with web technologies.</p>
+          <p>My journey is still unfolding. Every project, challenge, and new concept helps me become a better problem-solver and a more confident creator.</p>
+          <div class="detail-grid">
+            <div><span>FULL NAME</span><b>Santosh Khadka</b></div>
+            <div><span>LOCATION</span><b>Kathmandu</b></div>
+            <div><span>EDUCATION</span><b>BScCSIT</b></div>
+            <div><span>EMAIL</span><b>sk9865902594@gmail.com</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="skills">
+      <div class="section-heading"><p class="section-index">02 / WHAT I'M LEARNING</p><h2>My tech <span class="gradient-text">toolkit.</span></h2><p class="section-subtitle">A growing collection of tools and technologies I'm exploring. Skill levels are placeholders—adjust them to match your experience.</p></div>
+      <div class="skills-layout">
+        <div class="skill-panel">
+          <div class="panel-heading"><span class="panel-symbol">&lt;/&gt;</span><div><h3>Development</h3><p>Turning logic into experiences</p></div></div>
+          <div class="skill-item"><div><span>HTML</span><small>front end developer</small></div><div class="skill-track"><span style="width:80%"></span></div></div>
+          <div class="skill-item"><div><span>CSS</span><small>Making stylish</small></div><div class="skill-track"><span style="width:70%"></span></div></div>
+          <div class="skill-item"><div><span>JavaScript</span><small>Enjoying </small></div><div class="skill-track"><span style="width:45%"></span></div></div>
+          <div class="skill-item"><div><span>SQL</span><small>Learning</small></div><div class="skill-track"><span style="width:55%"></span></div></div>
+          <div class="skill-item"><div><span>Python</span><small>Average</small></div><div class="skill-track"><span style="width:45%"></span></div></div>
+        </div>
+        <div class="skill-item"><div><span>UI And UX Design</span><small>Beginner</small></div><div class="skill-track"><span style="width:65%"></span></div>
+        <div class="skill-item"><div><span>C AND C++</span><small>.Beginner</small></div><div class="skill-track"><span style="width:45%"></span></div>
+        <div class="skill-panel skill-panel-alt">
+
+
+          <br><br>
+          <div class="panel-heading"><span class="panel-symbol">✳</span><div><h3>Beyond code</h3><p>Skills that shape the process</p></div></div>
+          <div class="tag-cloud"><span>Problem solving</span><span>Creative thinking</span><span>Teamwork</span><span>Communication</span><span>Adaptability</span><span>Research</span><span>Time management</span><span>Curiosity</span></div>
+          <div class="learning-callout"><span class="callout-icon">↗</span><div><b>Currently exploring</b><p>Web development, UI design & new technologies.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="projects">
+      <div class="section-heading"><p class="section-index">03 / THINGS I'VE MADE</p><h2>Selected <span class="gradient-text">projects.</span></h2><p class="section-subtitle">A place to showcase class assignments, experiments, and personal builds. Replace the sample details with your real projects.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-featured"><div class="project-art art-one"><span class="art-code">&lt;html&gt;<br><em>build</em>( );<br>&lt;/html&gt;</span><span class="art-orb"></span></div><div class="project-info"><div class="project-meta"><span>01 / WEB DEVELOPMENT</span><span>........</span></div><h3>Personal Website</h3><p>A responsive website to introduce myself, share my interests, and bring my work together in one place.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#" class="project-link placeholder-link">Project link <span>↗</span></a></div></article>
+        <article class="project-card"><div class="project-art art-two"><div class="mini-window"><div class="mini-dots">● ● ●</div><div class="mini-lines"><i></i><i></i><i></i><i></i></div></div></div><div class="project-info"><div class="project-meta"><span>02 / PROGRAMMING</span><span>........</span></div><h3>Student Management System</h3><p>A simple project concept for organizing student information and records.</p><div class="project-tags"><span>Java</span><span>Database</span></div><a href="#" class="project-link placeholder-link">Project link <span>↗</span></a></div></article>
+        <article class="project-card"><div class="project-art art-three"><div class="database-shape"><span>DB</span><i></i><i></i><i></i></div></div><div class="project-info"><div class="project-meta"><span>03 / DATABASE</span><span>........</span></div><h3>Database Coursework</h3><p>Practice in organizing data, writing queries, and understanding database concepts.</p><div class="project-tags"><span>SQL</span><span>DBMS</span></div><a href="#" class="project-link placeholder-link">Project link <span>↗</span></a></div></article>
+      </div>
+      <p class="small-hint">Tip: Update each project title, description, technologies, and link with your own work.</p>
+    </section>
+
+    <section class="section-shell section-block journey-section" id="journey">
+      <div class="section-heading"><p class="section-index">04 / MY STORY SO FAR</p><h2>The learning <span class="gradient-text">journey.</span></h2></div>
+      <div class="timeline">
+        <div class="timeline-item"><span class="timeline-dot"></span><span class="timeline-date">........ — PRESENT</span><div><h3>Information Technology Student</h3><p>Ambition College / University</p><small>Learning the foundations of computing, programming, databases, and digital technologies.</small></div></div>
+        <div class="timeline-item"><span class="timeline-dot"></span><span class="timeline-date">........</span><div><h3>First steps into technology</h3><p>FUll STACK DEVELOPER</p><small>Add a milestone, course, achievement, or important learning experience here.</small></div></div>
+        <div class="timeline-item"><span class="timeline-dot"></span><span class="timeline-date">WHAT'S NEXT</span><div><h3>Building what's possible</h3><p>Future goal</p><small>Keep learning, build meaningful projects, and grow into a capable IT professional.</small></div></div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block life-section" id="interests">
+      <div class="section-heading"><p class="section-index">05 / OFF THE SCREEN</p><h2>Things I <span class="gradient-text">enjoy.</span></h2><p class="section-subtitle">Technology is a big interest, but there's more to me than code.</p></div>
+      <div class="interest-grid">
+        <div class="interest-card"><span>⌘</span><h3>Coding</h3><p>Exploring logic and creating useful things.</p></div>
+        <div class="interest-card"><span>◉</span><h3>Music</h3><p>Listening to music and finding inspiration.</p></div>
+        <div class="interest-card"><span>✧</span><h3>Photography</h3><p>Capturing moments and creative details.</p></div>
+        <div class="interest-card"><span>↗</span><h3>Exploring</h3><p>Discovering new places, ideas, and skills.</p></div>
+      </div>
+              <div class="interest-card"><span>⚽</span><h3>Sports</h3><p>Loving playing games like volleyball,football,cricket</p></div>
+      <div class="personal-favorites"><div><span class="mono-label">FAVOURITE QUOTE</span><p>“Great things are done by a series of small things brought together.”</p></div><div><span class="mono-label">FAVOURITE MOVIE</span><p>3 idiots</p></div><div><span class="mono-label">FAVOURITE PLAYER</span><p>Cristiano Ronaldo dos Santos Aveiro. ⚽🐐</p></div></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-shell contact-layout">
+        <div><p class="section-index">06 / GET IN TOUCH</p><h2>Have an idea?<br><span class="gradient-text">Let's connect.</span></h2><p class="contact-copy">Have a question, a project idea, or just want to say hello? I'd be happy to hear from you.</p><div class="contact-detail"><span>EMAIL</span><a href="mailto:sk9865902594@gmail.com">mygmail</a></div><div class="contact-detail"><span>LOCATION</span><b>Anamnagar</b></div><div class="social-links"><a href="#" class="placeholder-link">GitHub ↗</a><a href="#" class="placeholder-link">LinkedIn ↗</a><a href="#" class="placeholder-link">Instagram ↗</a></div></div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-top"><span class="mono-label">SEND A MESSAGE</span><span class="form-status"><i></i> OPEN TO CONNECT</span></div>
+          <label for="visitorName">Your name</label><input id="visitorName" name="name" type="text" placeholder="  " required>
+          <label for="visitorEmail">Your email</label><input id="visitorEmail" name="email" type="email" placeholder="anb@gmial.com required>
+          <label for="subject">Subject</label><select id="subject" name="subject" required><option value="">Choose a topic</option><option>General inquiry</option><option>Web development</option><option>Project discussion</option><option>Collaboration</option><option>Feedback</option></select>
+          <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          <button class="button button-primary submit-button" type="submit">Prepare message <span>↗</span></button>
+          <p class="form-note" id="formNote">This demo opens your email app. Add your email address in the code first.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">S</span><span>SANTOSH<span class="brand-dot">.</span></span></a><p>Designed & built with curiosity by <strong>Santosh Khadka</strong>.</p><a href="#home" class="back-top">BACK TO TOP ↑</a><span class="copyright">© <span id="year"></span> SANTOSH KHADKA. ALL RIGHTS RESERVED.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
